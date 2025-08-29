@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "359417093829",
+    "project_id": "grocery-to-do-list-app",
+    "storage_bucket": "grocery-to-do-list-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:359417093829:android:516cd8037a77cb72919aac",
+        "android_client_info": {
+          "package_name": "com.example.grocery_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBjn_4ZyXIE1Md5yj8q3IK0L23EVW7TbQg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
